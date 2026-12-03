@@ -58,8 +58,7 @@ Wedding_Card/
 └── tsconfig.json        # TypeScript configuration
 
 🌐 Live Demo
-
-View the Wedding Card
+https://abdullah-sualeha-walima.vercel.app/
 
 📄 License
 
